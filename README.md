@@ -4,7 +4,7 @@
 
 Cloud Platform and DevOps Engineer at Ericsson with 4+ years of experience building and operating production-grade cloud infrastructure, Kubernetes platforms, infrastructure automation, CI/CD systems, and observability.
 
-My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kubernetes, Terraform, Docker, Linux, CI/CD, Python, and production infrastructure operations.
+My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kubernetes, Terraform, Docker, Linux, CI/CD, Python.
 
 [Portfolio](https://impradeepkumargupta.github.io) · [LinkedIn](https://www.linkedin.com/in/impradeepkumargupta) · [GitHub](https://github.com/impradeepkumargupta) 
 ---
@@ -15,13 +15,13 @@ My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kube
 
 **February 2023 – Present · Gurugram, India**
 
-- Engineer and operate production-grade cloud platforms on Google Cloud and Google Kubernetes Engine supporting 100+ microservices and 1,000+ customer nodes across development, staging, and production environments.
+- Engineer and operate production-grade cloud platforms on Google Cloud and Google Kubernetes Engine supporting 100+ microservices and 1,000+ nodes across development, staging, and production environments.
 - Provision and manage cloud infrastructure using Terraform across networking, compute, Kubernetes, databases, and storage.
 - Deploy and support containerized applications using Kubernetes, GKE, Docker, Docker Compose, and Docker Swarm.
 - Design and maintain CI/CD workflows using GitHub Actions and Git-based delivery practices for application build, validation, and deployment.
 - Contribute to the migration of 250+ virtual machines from legacy infrastructure to Google Cloud with minimal disruption.
 - Reduced cloud infrastructure costs by approximately 30% through rightsizing, autoscaling, resource optimization, and monitoring-driven improvements.
-- Implement centralized logging, monitoring, and alerting using ELK Stack, Grafana, Zabbix, and Google Cloud Operations capabilities.
+- Implement centralized logging, monitoring, and alerting using Grafana, Zabbix and Google Cloud Logging and Cloud Monitoring.
 - Develop Python and Bash automation for deployment support, operational workflows, data collection, and repetitive tasks.
 - Administer Linux and RHEL systems, including package management, permissions, filesystem operations, networking, and troubleshooting.
 - Apply DevSecOps practices including security validation, deployment standardization, and controlled change across delivery workflows.
@@ -38,7 +38,7 @@ My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kube
 | Cost Optimization | ~30% infrastructure cost reduction |
 | Platform | Kubernetes · GKE · Docker |
 | Automation | Terraform · Python · Bash |
-| Observability | ELK · Grafana · Zabbix |
+| Observability | Cloud Logging and Monitoring · Grafana · Zabbix |
 
 ---
 
@@ -48,38 +48,10 @@ My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kube
 |---|---|
 | Cloud | GCP · GKE · Compute Engine · Cloud SQL · Cloud Storage · Pub/Sub · BigQuery · IAM |
 | Kubernetes | Kubernetes · GKE · Docker · Helm · Docker Compose · Docker Swarm |
-| IaC & Automation | Terraform · Ansible · Python · Bash · Configuration Management |
-| CI/CD | Git · GitHub · GitHub Actions · GitOps · Argo CD |
-| Observability | ELK Stack · Grafana · Zabbix · Cloud Monitoring · Logging · Alerting |
+| IaC & Automation | Terraform · Python · Bash |
+| CI/CD | Git · GitHub · GitHub Actions|
+| Observability | Grafana · Zabbix · Cloud Monitoring · Logging · Alerting |
 | Systems | Linux · RHEL · TCP/IP · DNS · HTTP · VPC · Troubleshooting |
-
----
-
-## Selected Work
-
-### Terraform GCP Modules
-
-Reusable Terraform infrastructure modules focused on Google Cloud infrastructure such as VPC, GKE, Cloud SQL, IAM, and remote state.
-
-[terraform-gcp-modules](https://github.com/impradeepkumargupta/terraform-gcp-modules)
-
-### AI for Cloud & DevOps
-
-Exploring practical applications of AI in cloud infrastructure, DevOps, platform operations, and engineering automation.
-
-[AI-for-Cloud-DevOps](https://github.com/impradeepkumargupta/AI-for-Cloud-DevOps)
-
-### Kubernetes
-
-Hands-on Kubernetes learning and platform engineering work covering container orchestration and production-oriented Kubernetes concepts.
-
-[Kubernetes](https://github.com/impradeepkumargupta/Kubernetes)
-
-### GCP Notes
-
-Technical notes and learning material covering Google Cloud and related cloud infrastructure concepts.
-
-[GCP-Notes](https://github.com/impradeepkumargupta/GCP-Notes)
 
 ---
 
@@ -100,7 +72,7 @@ Technical notes and learning material covering Google Cloud and related cloud in
 ### Bachelor of Technology — Computer Science and Engineering
 
 **Vellore Institute of Technology, Vellore, India**  
-2019 – 2023 · CGPA: 7.92 / 10
+2019 – 2023
 
 Relevant areas: Cloud Computing, Distributed Systems, Operating Systems, Computer Networks, Databases, Algorithms.
 
@@ -110,7 +82,7 @@ Relevant areas: Cloud Computing, Distributed Systems, Operating Systems, Compute
 
 ### COMPEX Merit Scholarship
 
-Received a competitive, fully funded undergraduate engineering scholarship through EdCIL India and the Embassy of India, Nepal, based on academic merit.
+Received a fully funded undergraduate engineering scholarship through EdCIL India and the Embassy of India, Nepal, based on academic merit.
 
 ---
 
@@ -124,14 +96,12 @@ Cloud Platform Engineering · Platform Engineering · DevOps · Site Reliability
 
 I am open to opportunities in:
 
-- Cloud Engineering
 - DevOps Engineering
 - Platform Engineering
 - Site Reliability Engineering
-- Cloud Infrastructure
-- Kubernetes Platform Engineering
+- Cloud Engineering
 
-Open to remote opportunities, relocation, and international roles with appropriate sponsorship.
+Open to remote opportunities, relocation Worldwide.
 
 ---
 
