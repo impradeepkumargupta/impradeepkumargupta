@@ -33,7 +33,7 @@ My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kube
 
 | Area | Impact |
 |---|---|
-| Production Scale | 1,000+ customer nodes · 100+ microservices |
+| Production Scale | 1000+ nodes across environments· 100+ microservices |
 | Cloud Migration | 250+ VMs migrated to GCP |
 | Cost Optimization | ~30% infrastructure cost reduction |
 | Platform | Kubernetes · GKE · Docker |
