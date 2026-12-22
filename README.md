@@ -1,8 +1,8 @@
-# Pradeep Kumar Gupta
+# Pradeep Gupta
 
 ## GCP Cloud and DevOps Engineer
 
-Cloud Platform and DevOps Engineer at Ericsson with 4+ years of experience building and operating production-grade cloud infrastructure, Kubernetes platforms, infrastructure automation, CI/CD systems, and observability.
+Cloud Platform and DevOps Engineer at Ericsson with 4+ years of experience building and operating production-grade cloud infrastructure, Kubernetes platforms, infrastructure automation, CI/CD pipelines, and observability.
 
 My primary expertise is in Google Cloud Platform, Google Kubernetes Engine, Kubernetes, Terraform, Docker, Linux, CI/CD, Python.
 
